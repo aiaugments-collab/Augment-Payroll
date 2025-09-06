@@ -1,0 +1,42 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle for the icon -->
+  <circle cx="30" cy="30" r="25" fill="url(#gradient1)" stroke="#ffffff" stroke-width="2"/>
+  
+  <!-- Gear/automation symbol -->
+  <g transform="translate(30, 30)">
+    <!-- Main gear -->
+    <path d="M-8,-12 L-6,-12 L-4,-16 L4,-16 L6,-12 L8,-12 L12,-8 L12,-6 L16,-4 L16,4 L12,6 L12,8 L8,12 L6,12 L4,16 L-4,16 L-6,12 L-8,12 L-12,8 L-12,6 L-16,4 L-16,-4 L-12,-6 L-12,-8 Z" fill="#ffffff" opacity="0.9"/>
+    <!-- Inner circle -->
+    <circle cx="0" cy="0" r="6" fill="url(#gradient1)"/>
+    <!-- Dollar sign in center -->
+    <text x="0" y="2" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#ffffff">$</text>
+  </g>
+  
+  <!-- Upward trending bars -->
+  <g transform="translate(45, 35)">
+    <rect x="0" y="10" width="3" height="10" fill="url(#gradient2)" rx="1"/>
+    <rect x="5" y="7" width="3" height="13" fill="url(#gradient2)" rx="1"/>
+    <rect x="10" y="4" width="3" height="16" fill="url(#gradient2)" rx="1"/>
+    <rect x="15" y="1" width="3" height="19" fill="url(#gradient2)" rx="1"/>
+  </g>
+  
+  <!-- Company name -->
+  <text x="75" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">
+    Augment
+  </text>
+  <text x="75" y="45" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#059669">
+    Payroll
+  </text>
+  
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#059669;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="gradient2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>
